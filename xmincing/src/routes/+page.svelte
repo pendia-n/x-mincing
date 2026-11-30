@@ -12,8 +12,8 @@
 			The little things you remember. The words your friends would choose. Bring them together in a
 			song for someone you love.
 		</p>
-		<a href="/create" class="button">Create a song ↗</a>
-		<p class="availability">Create together, from two to eight people.</p>
+		<a href="/create" class="button" data-l10n="Create a song ↗">Create a song ↗</a>
+		<p class="availability" data-l10n="Create together, from two to eight people.">Create together, from two to eight people.</p>
 	</div>
 	<div class="art" aria-hidden="true">
 		<div class="disc"><div>✳</div></div>
@@ -38,18 +38,18 @@
 	<div class="cards">
 		<article>
 			<span>01</span>
-			<h3>Invite your people</h3>
-			<p>Choose an occasion and send each person a prompt in your group chat or in person.</p>
+			<h3 data-l10n="Invite your people">Invite your people</h3>
+			<p data-l10n="Choose an occasion and send each person a prompt in your group chat or in person.">Choose an occasion and send each person a prompt in your group chat or in person.</p>
 		</article>
 		<article>
 			<span>02</span>
-			<h3>Collect the replies</h3>
-			<p>The host pays once and enters everyone’s answers.</p>
+			<h3 data-l10n="Collect the replies">Collect the replies</h3>
+			<p data-l10n="The host pays once and enters everyone’s answers.">The host pays once and enters everyone’s answers.</p>
 		</article>
 		<article>
 			<span>03</span>
-			<h3>Hear it together</h3>
-			<p>Those ideas become a short song with its own cover.</p>
+			<h3 data-l10n="Hear it together">Hear it together</h3>
+			<p data-l10n="Those ideas become a short song with its own cover.">Those ideas become a short song with its own cover.</p>
 		</article>
 	</div>
 </section>
